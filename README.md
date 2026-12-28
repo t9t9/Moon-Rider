@@ -1,6 +1,6 @@
 # Moon Rider
 
-**[Play in your browser](https://t9t9.github.io/Moon-Rider/)** · [Mobile edition](https://t9t9.github.io/Moon-Rider/mobile.html) · [Watch or download the 30-second trailer](https://github.com/t9t9/Moon-Rider/releases/tag/v1.0) · [MP4 · 1080p60](https://github.com/t9t9/Moon-Rider/releases/download/v1.0/Moon-Rider-30s-FHD60.mp4)
+**[Play in your browser](https://t9t9.github.io/Moon-Rider/)** · [Mobile edition](https://t9t9.github.io/Moon-Rider/mobile.html) · [Watch or download the 30-second trailer](https://github.com/t9t9/Moon-Rider/releases/tag/v1.1) · [MP4 · 1080p60](https://github.com/t9t9/Moon-Rider/releases/download/v1.1/Moon-Rider-30s-FHD60-v2.mp4)
 
 Two rivals, three crater jumps and 3.2 km of lunar rock stand between you and the finish gate at Tycho Base. Take the inside line through the canyon, then save enough boost to clear the rim.
 
@@ -52,6 +52,6 @@ The mobile edition uses lighter models and textures and prepares terrain in 96 m
 
 ## Offline play
 
-Download [index.html](https://github.com/t9t9/Moon-Rider/releases/download/v1.0/index.html) for the full build or [mobile.html](https://github.com/t9t9/Moon-Rider/releases/download/v1.0/mobile.html) for the compact build. Open the file in a browser that allows local HTML games. Each file includes the game, assets and soundtrack. No server or installation is required.
+Download [index.html](https://github.com/t9t9/Moon-Rider/releases/download/v1.1/index.html) for the full build or [mobile.html](https://github.com/t9t9/Moon-Rider/releases/download/v1.1/mobile.html) for the compact build. Open the file in a browser that allows local HTML games. Each file includes the game, assets and soundtrack. No server or installation is required.
 
-This repository contains the playable builds, preview and screenshots. The [release](https://github.com/t9t9/Moon-Rider/releases/tag/v1.0) includes the full 30-second trailer with stereo sound. See [Credits](CREDITS.md) for attribution and third-party notices.
+This repository contains the playable builds, preview and screenshots. The [release](https://github.com/t9t9/Moon-Rider/releases/tag/v1.1) includes the full 30-second trailer with stereo sound. See [Credits](CREDITS.md) for attribution and third-party notices.
