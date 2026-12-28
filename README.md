@@ -8,6 +8,8 @@ Two rivals, three crater jumps and 3.2 km of lunar rock stand between you and th
 
 ## The race
 
+The play link automatically opens the compact edition on phones and tablets. For a specific build, choose [desktop](https://t9t9.github.io/Moon-Rider/desktop.html) or [mobile](https://t9t9.github.io/Moon-Rider/mobile.html).
+
 You start at the back of a three-rover grid. The orange gates mark the route through Tycho Canyon. Blue lightning cells recharge your rockets, but chasing one can leave you out of position for the next ramp. Line up early and aim for the middle of the landing zone. A precise touchdown puts extra charge back in the battery.
 
 Switch into the cockpit to judge the gap between rivals. After the finish, watch your best passes and landings from new angles, save a photo or export a slow-motion highlight reel with music and engine sound. MP4 export requires browser support for H.264 and AAC encoding.
